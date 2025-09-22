@@ -1,0 +1,12 @@
+C:\Proyectos\Downloads\PagosNetCore-main\PagosNetCore-main\Netcore\Praxair.Negocio.BackPagosEnLinea\bin\Debug\net8.0\Praxair.Negocio.BackPagosEnLinea.deps.json
+C:\Proyectos\Downloads\PagosNetCore-main\PagosNetCore-main\Netcore\Praxair.Negocio.BackPagosEnLinea\bin\Debug\net8.0\Praxair.Negocio.BackPagosEnLinea.dll
+C:\Proyectos\Downloads\PagosNetCore-main\PagosNetCore-main\Netcore\Praxair.Negocio.BackPagosEnLinea\bin\Debug\net8.0\Praxair.Negocio.BackPagosEnLinea.pdb
+C:\Proyectos\Downloads\PagosNetCore-main\PagosNetCore-main\Netcore\Praxair.Negocio.BackPagosEnLinea\obj\Debug\net8.0\Praxair.Negocio.BackPagosEnLinea.csproj.AssemblyReference.cache
+C:\Proyectos\Downloads\PagosNetCore-main\PagosNetCore-main\Netcore\Praxair.Negocio.BackPagosEnLinea\obj\Debug\net8.0\Praxair.Negocio.BackPagosEnLinea.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\Downloads\PagosNetCore-main\PagosNetCore-main\Netcore\Praxair.Negocio.BackPagosEnLinea\obj\Debug\net8.0\Praxair.Negocio.BackPagosEnLinea.AssemblyInfoInputs.cache
+C:\Proyectos\Downloads\PagosNetCore-main\PagosNetCore-main\Netcore\Praxair.Negocio.BackPagosEnLinea\obj\Debug\net8.0\Praxair.Negocio.BackPagosEnLinea.AssemblyInfo.cs
+C:\Proyectos\Downloads\PagosNetCore-main\PagosNetCore-main\Netcore\Praxair.Negocio.BackPagosEnLinea\obj\Debug\net8.0\Praxair.Negocio.BackPagosEnLinea.csproj.CoreCompileInputs.cache
+C:\Proyectos\Downloads\PagosNetCore-main\PagosNetCore-main\Netcore\Praxair.Negocio.BackPagosEnLinea\obj\Debug\net8.0\Praxair.Negocio.BackPagosEnLinea.dll
+C:\Proyectos\Downloads\PagosNetCore-main\PagosNetCore-main\Netcore\Praxair.Negocio.BackPagosEnLinea\obj\Debug\net8.0\refint\Praxair.Negocio.BackPagosEnLinea.dll
+C:\Proyectos\Downloads\PagosNetCore-main\PagosNetCore-main\Netcore\Praxair.Negocio.BackPagosEnLinea\obj\Debug\net8.0\Praxair.Negocio.BackPagosEnLinea.pdb
+C:\Proyectos\Downloads\PagosNetCore-main\PagosNetCore-main\Netcore\Praxair.Negocio.BackPagosEnLinea\obj\Debug\net8.0\ref\Praxair.Negocio.BackPagosEnLinea.dll

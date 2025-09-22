@@ -1,0 +1,160 @@
+﻿@{
+    ViewBag.Title = "Pago con Nequi";
+}
+<link rel="stylesheet" href="~/Content/bootstrap.min.css" />
+<link href="~/css/font-awesome.min.css" rel="stylesheet" />
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index</title>
+</head>
+<body>
+    <div class="row">
+        <div class="col-sm-3">
+            <label>Monto: $</label>
+            <span id="TxtMonto">@ViewBag.Monto</span>
+        </div>
+        <div class="col-sm-3">
+            <label>Referencia:</label>
+            <span id="TxtReferencia">@ViewBag.Referencia</span>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-sm-3">
+            <label>Teléfono:</label>
+        </div>
+        <div class="col-sm-3">
+            <input type="number" id="TxtTelefono" maxlength="15" />
+        </div>
+    </div>
+
+    
+    <hr />
+    <div class="row" style="margin-top:5px; margin-left:5px">
+        <div class="col-lg-1">
+
+        </div>
+        <div class="col-lg-1">
+
+        </div>
+        <div class="col-lg-1">
+            <button id="BtnPagoNequi" class="btn btn-lg" style="background-color:blue; color:white"><i class="fa fa-money"> Pagar</i></button>
+        </div>
+    </div>
+
+
+    <!--Modal zone-->
+    <div class="modal fade" id="DivValidacionPago">
+        <div class="modal-dialog" style="width:450px">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title" style="font-size: 200%;font-weight:normal;text-align: center;">Pago  </h3>
+                    <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-xs-10" style="margin:5px">
+                            <span id="TxtPreguntaModalPago"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" id="BtnAceptarValidacionPago" class="btn alert-info" style="background-color: darkslateblue; color: aliceblue" data-dismiss="modal">Ok</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Modal zone-->
+
+    <div class="modal fade" id="DivValidacionPagoDatos">
+        <div class="modal-dialog" style="width:450px">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title" style="font-size: 200%;font-weight:normal;text-align: center;">Pago  </h3>
+                    <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-xs-10" style="margin:5px">
+                            <span id="TxtPreguntaModalPagoDatos"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" id="BtnAceptarValidacionPagoDatos" class="btn alert-info" style="background-color: darkslateblue; color: aliceblue" data-dismiss="modal">Ok</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+</body>
+</html>
+
+
+@section scripts{
+    <link rel="stylesheet" href="~/Content/bootstrap.min.css" />
+    <script src="~/Scripts/jquery-3.4.1.js"></script>
+    <script src="~/Scripts/jquery-ui.js"></script>
+    <script src="~/Scripts/bootstrap.min.js"></script>
+
+    <script type="text/javascript">
+       var myVar = '/PagoNequi';
+        //var myVar = '/IU/PagoNequi';
+        var _empid = '';
+        var _monto = '';
+        var _tele = '';
+        $(document).ready(function () {
+             $('#TxtReferencia').prop('disabled', true);
+             _monto = @ViewBag.Monto;
+            _empid = '@ViewBag.empId';
+            _tele = '@ViewBag.tele';
+            $('#TxtTelefono').val(_tele);
+            //ValidarValor();
+        });
+
+        $('#BtnPagoNequi').on('click', function () {
+            $('#BtnPagoNequi').prop('disabled', true);
+            var _telefono = $('#TxtTelefono').val();
+            var _monto = @ViewBag.Monto * 100;
+            var _refe = '@ViewBag.Referencia';
+            var msg = '';
+            var _mail = $('#TxtMail').val();
+            var _indice = -1;
+
+            if (msg.length > 0) {
+                $('#TxtPreguntaModalPagoDatos').html(msg);
+                $('#DivValidacionPagoDatos').modal('show');
+            }
+            else {
+                var l = $.post(myVar + '/RealizarPagoNequi', {
+                    telefono: _telefono, monto: _monto, referencia: _refe
+                }, function (data) {
+                    if (data) {
+                        $('#TxtPreguntaModalPago').html('<p>Pago realizado con éxito<p/>');
+                        $('#DivValidacionPago').modal('show');
+                    }
+                    else {
+                        $('#TxtPreguntaModalPago').html('<p>Existe un problema con el pago, por favor intente mas tarde o comuniquese con el administrador<p/>');
+                        $('#DivValidacionPago').modal('show');
+                    }
+                });
+            }
+        });
+
+
+
+
+        $('#BtnAceptarValidacionPago').on('click', function () {
+            location.href = ('../Vacio/Index');
+        });
+
+
+    </script>
+}

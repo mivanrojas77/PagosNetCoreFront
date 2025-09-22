@@ -1,0 +1,345 @@
+﻿
+@{
+    ViewBag.Title = "Pago";
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index</title>
+</head>
+<body>
+    <div>
+        <div class="row" id="DivMontoUni">
+            <div class="col-sm-3" style="margin: 2px">
+                <label>Monto:</label>
+            </div>
+            <div class="col-sm-3" style="margin:5px">
+                <input type="text" id="TxtMontoUni" maxlength="20" disabled="disabled" />
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-3" style="margin: 2px">
+                <label>Cargos al pago:</label>
+            </div>
+            <div class="col-sm-3" style="margin:5px">
+                <select name="CboCargoPagosUni" id="CboCargoPagosUni" style="margin-right:15px">
+                    <option value="-1">Seleccione...</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-sm-3" style="margin: 2px">
+                <label>Saldo a pagar:</label>
+            </div>
+            <div class="col-sm-3" style="margin:5px">
+                <input type="text" id="TxtMontoCargoUni" maxlength="20" />
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-sm-3" style="margin: 2px">
+                <label>Comisión:</label>
+            </div>
+            <div class="col-sm-3" style="margin:5px">
+                <input type="text" id="TxtDiferenciaUni" maxlength="20" disabled />
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-sm-3" style="margin: 2px">
+                <label>Monto Total:</label>
+            </div>
+            <div class="col-sm-3" style="margin:5px">
+                <input type="text" id="TxtMontoTotalUni" maxlength="20" disabled />
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-sm-3" style="margin: 2px">
+                <label>Referencia:</label>
+            </div>
+            <div class="col-sm-3" style="margin:5px">
+                <input type="text" id="TxtReferenciaUni" maxlength="20" />
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-sm-3" style="margin:5px">
+                <input type="button" id="btnPagarUni" maxlength="20" value="Pagar" />
+            </div>
+        </div>
+        <form>
+        </form>
+    </div>
+
+    <!--Modal zone-->
+    <div class="modal fade" id="DivValidacionPagoUni">
+        <div class="modal-dialog" style="width:450px">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title" style="font-size: 200%;font-weight:normal;text-align: center;">Pago</h3>
+                    <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-xs-10" style="margin:5px">
+                            <span id="TxtPreguntaModalPagoUni"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" id="BtnAceptarValidacionPagoUni" class="btn alert-info" style="background-color: darkslateblue; color: aliceblue" data-dismiss="modal">Ok</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
+
+@section scripts{
+
+    <link rel="stylesheet" href="~/Content/bootstrap.min.css" />
+    <script src="~/Scripts/jquery-3.4.1.js"></script>
+    <script src="~/Scripts/jquery-ui.js"></script>
+    <script src="~/Scripts/bootstrap.min.js"></script>
+    <script type="text/javascript" src="https://checkout.wompi.co/widget.js"></script>
+
+    <script type="text/javascript">
+        var montoComparar = 0;
+        var init = 0;
+        var _monto = 0;
+        var _refe = '';
+        var _direccion = 'https://localhost:44385/DetallePago/Index?id=transaction';
+        var _llavePublica = 'pub_test_8pyhExyKxugyh0zPygGfYVE2Gmxpbg5C';
+        var _empId = '';
+        //var myVar = '/IU/Pago';
+        var myVar = '/Pago';
+        var montoMultiple = 0;
+        var v = 0;
+        var _multipago = '';
+
+        const formatter = new Intl.NumberFormat('en-US', {
+            style: 'currency',
+            currency: 'USD',
+            minimumFractionDigits: 0
+        });
+
+        $(document).ready(function () {
+            debugger;
+            $('#TxtReferencia').prop('disabled', true);
+            _empid = '@ViewBag.empId';
+            _multipago = '@ViewBag.mp';
+            if ('@ViewBag.Monto' == '0') {
+                location.href = ('../ErrorPago/Index');
+
+                return;
+            }
+
+            ValidarValor();
+            if (_multipago == 't') {
+                $('#DivMontoUni').prop('hidden', true);
+            }
+
+
+        });
+
+        function ValidarValor() {
+            debugger;
+            var datos = $.post(myVar + '/ObtenerValorAPagar', { referencia: '@ViewBag.Referencia', monto: '@ViewBag.Monto', empId: _empId }, function (da) {
+                _monto = da * 100;
+                var datosC = $.post(myVar + '/ObtenerConsecutivoPago', { referencia: '@ViewBag.Referencia', monto: '@ViewBag.Monto' }, function (d) {
+                    _refe = '@ViewBag.Referencia' + '_' + d;
+                    if ('@ViewBag.mp' != 't') {
+                        var m = Math.round(_monto / 100).toString();
+                        m = formatter.format(m);
+                        montoComparar = _monto / 100;
+                        $('#TxtMontoCargoUni').val(m);
+                    }
+                    $('#TxtMontoUni').val(m);
+                    $('#TxtReferenciaUni').val(_refe);
+                    init = 1;
+                });
+                InitCombo();
+            });
+
+            var n = formatter.format('@ViewBag.Monto');
+            $('#TxtMontoCargoUni').prop('disabled', true);
+            $('#TxtMontoCargoUni').val(n);
+
+        }
+
+        function InitCombo() {
+            var l = $.post(myVar + '/ListarCargoPago', { }, function (data) {
+                $('#CboCargoPagosUni').empty();
+                $.each(data, function (i, item) {
+                    $('#CboCargoPagosUni').append($('<option>', {
+                        value: item.Id,
+                        text: item.Tipo
+                    }));
+                });
+            });
+        }
+
+        $('#TxtMontoCargoUni').on('change', function () {
+            debugger;
+            var s = $('#TxtMontoCargoUni').val().replace('$', '').replace(',', '').replace(',', '').replace(',', '');
+            var t = $('#TxtMontoUni').val().replace('$', '').replace(',', '').replace(',', '').replace(',', '');
+            var d = $('#TxtDiferenciaUni').val().replace('$', '').replace(',', '').replace(',', '').replace(',', '');
+
+            if (d == '') {
+                d = '0';
+            }
+
+
+            if (_multipago.length == 0) {
+                if (parseInt(t) < parseInt(s) - parseInt(d)) {
+                    $('#TxtPreguntaModalPagoUni').html('<p>El saldo a pagar no puede ser mayor al monto indicado.</p>');
+                    $('#DivValidacionPagoUni').modal('show');
+                    $('#btnPagarUni').prop('disabled', true);
+                    $('#TxtMontoCargoUni').val('');
+                    return false;
+                }
+                else {
+                    var z = parseInt(s) + parseInt(d);
+                    var zz = formatter.format(z);
+                    $('#TxtMontoTotalUni').val(zz);
+                    $('#CboCargoPagosUni').val(-1);
+                }
+            }
+            else {
+                $('#btnPagarUni').prop('disabled', false);
+            }
+            s = formatter.format(s);
+            $('#TxtMontoCargoUni').val(s);
+        });
+
+        $('#CboCargoPagosUni').on('change', function () {
+            debugger;
+            var vv = '';
+            var vp = '';
+
+            v = $('#TxtMontoUni').val();
+            vv = v;
+            vp = $('#TxtMontoCargoUni').val();
+
+            if (vv != vp)
+                v = vp;
+
+
+            v = v.replace('$','');
+            v = v.replace(',', '');
+            v = v.replace(',', '');
+            v = v.replace(',', '');
+
+
+
+            var vId = $('#CboCargoPagosUni').val();
+            var vValor = '$' + v;
+
+
+            var l = $.post(myVar + '/ListarValorCargoPago', { id: vId, valor: v }, function (data) {
+                var m = formatter.format(Math.round(data));
+
+                vValor = vValor.replace('$','');
+                vValor = vValor.replace(',','');
+                vValor = vValor.replace(',', '');
+                vValor = vValor.replace(',', '');
+                vValor = vValor.replace(',', '');
+
+                m = m.replace('$', '');
+                m = m.replace(',', '');
+                m = m.replace(',', '');
+                m = m.replace(',', '');
+                m = m.replace(',', '');
+
+                var dife = 0;
+                var dif = '';
+                dife = m - vValor;
+                var valorMostrar = 0;
+
+                var z = parseInt(m);
+                valorMostrar = z - dife;
+		        dif = formatter.format(dife.toString());
+                $('#TxtDiferenciaUni').val(dif);
+
+                m = formatter.format(m);
+		        var zz = formatter.format(z);
+                if ('@ViewBag.mp' != 't') {
+                    $('#TxtMontoCargoUni').val(formatter.format(valorMostrar.toString()));
+                    $('#TxtMontoTotalUni').val(m);
+                }
+                $('#btnPagarUni').prop('disabled', false);
+
+            });
+        });
+
+        $('#btnPagarUni').on('click', function () {
+            debugger;
+            $('#btnPagarUni').prop('disabled', true);
+
+            var a = $('#TxtMontoUni').val().replace('$', '').replace(',', '').replace(',', '').replace(',', '');
+            var comision = $('#TxtMontoCargoUni').val().replace('$', '').replace(',', '').replace(',', '').replace(',', '');
+            var diferencia = $('#TxtDiferenciaUni').val().replace('$', '').replace(',', '').replace(',', '').replace(',', '');
+
+            var vId = $('#CboCargoPagosUni').val();
+
+            var aa = parseInt(a) + parseInt(comision);
+
+            if (vId == -1) {
+                $('#TxtPreguntaModalPagoUni').html('<p>Debe seleccionar el método de pago.</p>');
+                $('#DivValidacionPagoUni').modal('show');
+                return false;
+            }
+
+            if (comision < 1000) {
+                $('#TxtPreguntaModalPagoUni').html('<p>El monto diligenciado debe ser mayor a $999.</p>');
+                $('#DivValidacionPagoUni').modal('show');
+                $('#btnPagarUni').prop('disabled', true);
+                return false;
+            }
+
+
+            if ('@ViewBag.mp' != 't') {
+                var l = $.post(myVar + '/ListarValorCargoPago', { id: vId, valor: aa }, function (data) {
+                    var b = $('#TxtMontoCargoUni').val().replace('$', '').replace(',', '').replace(',', '').replace(',', '');
+                    var refe = $('#TxtReferenciaUni').val();
+                    var mont = $('#TxtMontoCargoUni').val();
+                    var vMetodo = $('#CboCargoPagosUni').val();
+                    mont = mont.replace('$', '').replace(',', '').replace(',', '').replace(',', '');
+
+                    var l = $.post(myVar + '/RegistrarPagoDetalle', { documento: refe, valor: 0, metodo: vMetodo }, function (data) {
+
+                        _monto = $('#TxtMontoCargoUni').val();
+                        _monto = _monto.replace('$', '');
+                        _monto = _monto.replace(',', '');
+                        _monto = _monto.replace(',', '');
+                        _monto = _monto.replace(',', '');
+
+                        _monto = (parseFloat(_monto) + parseFloat(diferencia)) * 100;
+
+                        if (init == 0) {
+                            return false;
+                        }
+                        else {
+                            if ($('#CboCargoPagosUni').val() == 1) {
+                                location.href = ('../PagoPSE/Index?monto=' + _monto + '&referencia=' + refe);
+                            }
+                            else if ($('#CboCargoPagosUni').val() == 2) {
+                                location.href = ('../PagoTDC/Index?monto=' + _monto + '&referencia=' + refe);
+                            }
+                            else {
+                                location.href = ('../PagoTransfer/Index?monto=' + _monto + '&referencia=' + refe);
+                            }
+                        }
+                    });
+                });
+            }
+        });
+
+    </script>
+}
