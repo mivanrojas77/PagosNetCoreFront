@@ -101,15 +101,17 @@
     <script src="~/Scripts/jquery-3.4.1.js"></script>
     <script src="~/Scripts/jquery-ui.js"></script>
     <script src="~/Scripts/bootstrap.min.js"></script>
+    @inject IConfiguration Configuration
 
     <script type="text/javascript">
-
-        var myVar = '/CrearUsuario';
-        //var myVar = '/IU/CrearUsuario';
+        var raiz = '@Configuration["AppSettings:021"]';
+        var myVar = raiz + 'CrearUsuario';
         var usu = '';
         var tok = '';
         $(document).ready(function () {
         });
+
+        $.get('')
 
 
         function CrearUsuario() {

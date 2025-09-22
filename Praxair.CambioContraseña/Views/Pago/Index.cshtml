@@ -101,6 +101,8 @@
 </body>
 </html>
 
+@inject IConfiguration Configuration
+
 @section scripts{
 
     <link rel="stylesheet" href="~/Content/bootstrap.min.css" />
@@ -110,6 +112,8 @@
     <script type="text/javascript" src="https://checkout.wompi.co/widget.js"></script>
 
     <script type="text/javascript">
+        var raiz = '@Configuration["AppSettings:021"]';
+
         var montoComparar = 0;
         var init = 0;
         var _monto = 0;
@@ -118,7 +122,7 @@
         var _llavePublica = 'pub_test_8pyhExyKxugyh0zPygGfYVE2Gmxpbg5C';
         var _empId = '';
         //var myVar = '/IU/Pago';
-        var myVar = '/Pago';
+        var myVar = raiz + 'Pago';
         var montoMultiple = 0;
         var v = 0;
         var _multipago = '';

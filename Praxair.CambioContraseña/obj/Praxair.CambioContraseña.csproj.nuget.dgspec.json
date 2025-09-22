@@ -1,23 +1,24 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.CambioContraseña\\Praxair.CambioContraseña.csproj": {}
+    "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\Praxair.CambioContraseña.csproj": {}
   },
   "projects": {
-    "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.CambioContraseña\\Praxair.CambioContraseña.csproj": {
+    "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\Praxair.CambioContraseña.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.CambioContraseña\\Praxair.CambioContraseña.csproj",
+        "projectUniqueName": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\Praxair.CambioContraseña.csproj",
         "projectName": "Praxair.CambioContraseña",
-        "projectPath": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.CambioContraseña\\Praxair.CambioContraseña.csproj",
-        "packagesPath": "C:\\Users\\ET7M2R3\\.nuget\\packages\\",
-        "outputPath": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.CambioContraseña\\obj\\",
+        "projectPath": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\Praxair.CambioContraseña.csproj",
+        "packagesPath": "C:\\Users\\c7ss74\\.nuget\\packages\\",
+        "outputPath": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
         ],
         "configFilePaths": [
-          "C:\\Users\\ET7M2R3\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\c7ss74\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -33,8 +34,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.Negocio.BackPagosEnLinea\\Praxair.Negocio.BackPagosEnLinea.csproj": {
-                "projectPath": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.Negocio.BackPagosEnLinea\\Praxair.Negocio.BackPagosEnLinea.csproj"
+              "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.Negocio.BackPagosEnLinea\\Praxair.Negocio.BackPagosEnLinea.csproj": {
+                "projectPath": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.Negocio.BackPagosEnLinea\\Praxair.Negocio.BackPagosEnLinea.csproj"
               }
             }
           }
@@ -48,8 +49,7 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.300"
+        }
       },
       "frameworks": {
         "net8.0": {
@@ -83,24 +83,25 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.300/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.Negocio.BackPagosEnLinea\\Praxair.Negocio.BackPagosEnLinea.csproj": {
+    "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.Negocio.BackPagosEnLinea\\Praxair.Negocio.BackPagosEnLinea.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.Negocio.BackPagosEnLinea\\Praxair.Negocio.BackPagosEnLinea.csproj",
+        "projectUniqueName": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.Negocio.BackPagosEnLinea\\Praxair.Negocio.BackPagosEnLinea.csproj",
         "projectName": "Praxair.Negocio.BackPagosEnLinea",
-        "projectPath": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.Negocio.BackPagosEnLinea\\Praxair.Negocio.BackPagosEnLinea.csproj",
-        "packagesPath": "C:\\Users\\ET7M2R3\\.nuget\\packages\\",
-        "outputPath": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.Negocio.BackPagosEnLinea\\obj\\",
+        "projectPath": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.Negocio.BackPagosEnLinea\\Praxair.Negocio.BackPagosEnLinea.csproj",
+        "packagesPath": "C:\\Users\\c7ss74\\.nuget\\packages\\",
+        "outputPath": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.Negocio.BackPagosEnLinea\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
         ],
         "configFilePaths": [
-          "C:\\Users\\ET7M2R3\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\c7ss74\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -127,8 +128,7 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.300"
+        }
       },
       "frameworks": {
         "net8.0": {
@@ -138,9 +138,9 @@
               "target": "Package",
               "version": "[13.0.3, )"
             },
-            "Oracle.ManagedDataAccess": {
+            "Oracle.ManagedDataAccess.Core": {
               "target": "Package",
-              "version": "[19.28.0, )"
+              "version": "[3.21.190, )"
             },
             "System.Configuration.ConfigurationManager": {
               "target": "Package",
@@ -163,7 +163,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.300/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

@@ -9,85 +9,83 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = Praxair.CambioContraseña
 build_property.RootNamespace = Praxair.CambioContraseña
-build_property.ProjectDir = C:\Proyectos\Downloads\PagosNetCore-main\PagosNetCore-main\Netcore\Praxair.CambioContraseña\
+build_property.ProjectDir = C:\Proyectos\PagosNetCore\PagosNetCoreFront\Praxair.CambioContraseña\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Proyectos\Downloads\PagosNetCore-main\PagosNetCore-main\Netcore\Praxair.CambioContraseña
+build_property.MSBuildProjectDirectory = C:\Proyectos\PagosNetCore\PagosNetCoreFront\Praxair.CambioContraseña
 build_property._RazorSourceGeneratorDebug = 
-build_property.EffectiveAnalysisLevelStyle = 8.0
-build_property.EnableCodeStyleSeverity = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/BroadCast/Index.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/BroadCast/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQnJvYWRDYXN0XEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/CrearUsuario/Index.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/CrearUsuario/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3JlYXJVc3VhcmlvXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/DetallePago/Index.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/DetallePago/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGV0YWxsZVBhZ29cSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/Envio/Index.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/Envio/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW52aW9cSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/Home/Index.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/Multipago/Index.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/Multipago/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTXVsdGlwYWdvXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/PagoBancolombia/Index.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/PagoBancolombia/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFnb0JhbmNvbG9tYmlhXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/PagoNequi/Index.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/PagoNequi/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFnb05lcXVpXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/PagoPSE/Index.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/PagoPSE/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFnb1BTRVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/PagoTDC/Index.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/PagoTDC/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFnb1REQ1xJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/PagoTDD/Index.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/PagoTDD/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFnb1RERFxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/PagoTransfer/Index.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/PagoTransfer/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFnb1RyYW5zZmVyXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/PagoUnico/Index.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/PagoUnico/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFnb1VuaWNvXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/Pago/Index.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/Pago/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFnb1xJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/Shared/Error.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/Shared/_Layout.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/Vacio/Index.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/Vacio/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmFjaW9cSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Proyectos/Downloads/PagosNetCore-main/PagosNetCore-main/Netcore/Praxair.CambioContraseña/Views/_ViewStart.cshtml]
+[C:/Proyectos/PagosNetCore/PagosNetCoreFront/Praxair.CambioContraseña/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 

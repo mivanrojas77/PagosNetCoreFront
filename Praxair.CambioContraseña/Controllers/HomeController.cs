@@ -54,7 +54,7 @@ namespace Praxair.CambioContraseña.Controllers
             var tok = token;
 
 
-            var url = System.Configuration.ConfigurationManager.AppSettings["008"] + usu + @"/" + pass;
+            var url = Praxair.Negocio.BackPagosEnLinea.Utilidades.Estatico.Url + usu + @"/" + pass;
             var request = (HttpWebRequest)WebRequest.Create(url);
             request.Method = "GET";
             request.ContentType = "application/json";

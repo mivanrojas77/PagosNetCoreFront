@@ -1,27 +1,61 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.CambioContrase\u00F1a\\",
+  "WorkspaceRootPath": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\downloads\\pagosnetcore-main\\pagosnetcore-main\\netcore\\praxair.cambiocontrase\u00F1a\\controllers\\crearusuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|solutionrelative:controllers\\crearusuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\pagosnetcore\\pagosnetcorefront\\praxair.cambiocontrase\u00F1a\\views\\vacio\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|solutionrelative:views\\vacio\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\downloads\\pagosnetcore-main\\pagosnetcore-main\\netcore\\praxair.cambiocontrase\u00F1a\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\pagosnetcore\\pagosnetcorefront\\praxair.cambiocontrase\u00F1a\\views\\pagounico\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|solutionrelative:views\\pagounico\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CDCEED99-067A-0B61-8F8B-96BD05292FB0}|..\\Praxair.Negocio.BackPagosEnLinea\\Praxair.Negocio.BackPagosEnLinea.csproj|c:\\proyectos\\downloads\\pagosnetcore-main\\pagosnetcore-main\\netcore\\praxair.negocio.backpagosenlinea\\utilidades\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\pagosnetcore\\pagosnetcorefront\\praxair.cambiocontrase\u00F1a\\views\\pagotransfer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|solutionrelative:views\\pagotransfer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CDCEED99-067A-0B61-8F8B-96BD05292FB0}|..\\Praxair.Negocio.BackPagosEnLinea\\Praxair.Negocio.BackPagosEnLinea.csproj|c:\\proyectos\\downloads\\pagosnetcore-main\\pagosnetcore-main\\netcore\\praxair.negocio.backpagosenlinea\\utilidades\\estatico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\pagosnetcore\\pagosnetcorefront\\praxair.cambiocontrase\u00F1a\\views\\pagotdd\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|solutionrelative:views\\pagotdd\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\downloads\\pagosnetcore-main\\pagosnetcore-main\\netcore\\praxair.cambiocontrase\u00F1a\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\pagosnetcore\\pagosnetcorefront\\praxair.cambiocontrase\u00F1a\\views\\pagotdc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|solutionrelative:views\\pagotdc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\downloads\\pagosnetcore-main\\pagosnetcore-main\\netcore\\praxair.cambiocontrase\u00F1a\\views\\crearusuario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\pagosnetcore\\pagosnetcorefront\\praxair.cambiocontrase\u00F1a\\views\\pagopse\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|solutionrelative:views\\pagopse\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\pagosnetcore\\pagosnetcorefront\\praxair.cambiocontrase\u00F1a\\views\\pagonequi\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|solutionrelative:views\\pagonequi\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\pagosnetcore\\pagosnetcorefront\\praxair.cambiocontrase\u00F1a\\views\\pagobancolombia\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|solutionrelative:views\\pagobancolombia\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\pagosnetcore\\pagosnetcorefront\\praxair.cambiocontrase\u00F1a\\views\\pago\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|solutionrelative:views\\pago\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\pagosnetcore\\pagosnetcorefront\\praxair.cambiocontrase\u00F1a\\views\\multipago\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|solutionrelative:views\\multipago\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\pagosnetcore\\pagosnetcorefront\\praxair.cambiocontrase\u00F1a\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\pagosnetcore\\pagosnetcorefront\\praxair.cambiocontrase\u00F1a\\views\\envio\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|solutionrelative:views\\envio\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\pagosnetcore\\pagosnetcorefront\\praxair.cambiocontrase\u00F1a\\views\\detallepago\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|solutionrelative:views\\detallepago\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|c:\\proyectos\\pagosnetcore\\pagosnetcorefront\\praxair.cambiocontrase\u00F1a\\views\\crearusuario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{FF6FF9D6-B1BB-28FB-BBAC-EAC18FE407E0}|Praxair.CambioContrase\u00F1a.csproj|solutionrelative:views\\crearusuario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
@@ -32,143 +66,189 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 13,
+          "SelectedChildIndex": 0,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Conexion.cs",
-              "DocumentMoniker": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.Negocio.BackPagosEnLinea\\Utilidades\\Conexion.cs",
-              "RelativeDocumentMoniker": "..\\Praxair.Negocio.BackPagosEnLinea\\Utilidades\\Conexion.cs",
-              "ToolTip": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.Negocio.BackPagosEnLinea\\Utilidades\\Conexion.cs",
-              "RelativeToolTip": "..\\Praxair.Negocio.BackPagosEnLinea\\Utilidades\\Conexion.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-22T11:41:43.79Z",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\Vacio\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Vacio\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\Vacio\\Index.cshtml",
+              "RelativeToolTip": "Views\\Vacio\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T12:56:15.809Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.CambioContrase\u00F1a\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.CambioContrase\u00F1a\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-22T11:40:11.341Z",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\PagoUnico\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\PagoUnico\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\PagoUnico\\Index.cshtml",
+              "RelativeToolTip": "Views\\PagoUnico\\Index.cshtml",
+              "ViewState": "AQIAAGkAAAAAAAAAAAAAAHsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T12:55:22.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\PagoTransfer\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\PagoTransfer\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\PagoTransfer\\Index.cshtml",
+              "RelativeToolTip": "Views\\PagoTransfer\\Index.cshtml",
+              "ViewState": "AQIAAI0AAAAAAAAAAAAAAKEAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T12:54:46.114Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Estatico.cs",
-              "DocumentMoniker": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.Negocio.BackPagosEnLinea\\Utilidades\\Estatico.cs",
-              "RelativeDocumentMoniker": "..\\Praxair.Negocio.BackPagosEnLinea\\Utilidades\\Estatico.cs",
-              "ToolTip": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.Negocio.BackPagosEnLinea\\Utilidades\\Estatico.cs",
-              "RelativeToolTip": "..\\Praxair.Negocio.BackPagosEnLinea\\Utilidades\\Estatico.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-22T11:37:52.564Z",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\PagoTDD\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\PagoTDD\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\PagoTDD\\Index.cshtml",
+              "RelativeToolTip": "Views\\PagoTDD\\Index.cshtml",
+              "ViewState": "AQIAAIEAAAAAAAAAAAAAAJYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T12:54:13.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\PagoTDC\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\PagoTDC\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\PagoTDC\\Index.cshtml",
+              "RelativeToolTip": "Views\\PagoTDC\\Index.cshtml",
+              "ViewState": "AQIAAHsAAAAAAAAAAAAAAJUAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T12:53:41.714Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.CambioContrase\u00F1a\\Views\\CrearUsuario\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\CrearUsuario\\Index.cshtml",
-              "ToolTip": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.CambioContrase\u00F1a\\Views\\CrearUsuario\\Index.cshtml",
-              "RelativeToolTip": "Views\\CrearUsuario\\Index.cshtml",
-              "ViewState": "AgIAAGAAAAAAAAAAAAAAAG0AAAAVAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\PagoPSE\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\PagoPSE\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\PagoPSE\\Index.cshtml",
+              "RelativeToolTip": "Views\\PagoPSE\\Index.cshtml",
+              "ViewState": "AQIAAKsAAAAAAAAAAAAAAMUAAAAbAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-22T11:22:56.693Z",
+              "WhenOpened": "2025-09-22T12:53:06.987Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CrearUsuarioController.cs",
-              "DocumentMoniker": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.CambioContrase\u00F1a\\Controllers\\CrearUsuarioController.cs",
-              "RelativeDocumentMoniker": "Controllers\\CrearUsuarioController.cs",
-              "ToolTip": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.CambioContrase\u00F1a\\Controllers\\CrearUsuarioController.cs",
-              "RelativeToolTip": "Controllers\\CrearUsuarioController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-22T11:23:18.06Z",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\PagoNequi\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\PagoNequi\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\PagoNequi\\Index.cshtml",
+              "RelativeToolTip": "Views\\PagoNequi\\Index.cshtml",
+              "ViewState": "AQIAAFoAAAAAAAAAAAAAAG8AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T12:52:35.099Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.CambioContrase\u00F1a\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Proyectos\\Downloads\\PagosNetCore-main\\PagosNetCore-main\\Netcore\\Praxair.CambioContrase\u00F1a\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-22T11:17:43.094Z",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\PagoBancolombia\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\PagoBancolombia\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\PagoBancolombia\\Index.cshtml",
+              "RelativeToolTip": "Views\\PagoBancolombia\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T12:52:26.876Z",
               "EditorCaption": ""
-            }
-          ]
-        },
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": -1,
-          "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\Pago\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Pago\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\Pago\\Index.cshtml",
+              "RelativeToolTip": "Views\\Pago\\Index.cshtml",
+              "ViewState": "AQIAAGYAAAAAAAAAAAAAAHwAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T12:51:41.755Z",
+              "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\Multipago\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Multipago\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\Multipago\\Index.cshtml",
+              "RelativeToolTip": "Views\\Multipago\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T12:51:37.604Z",
+              "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{320fd13f-632f-4b16-9527-a1adfe555f6c}"
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAACQAAAAAAAAAAAAAAEwAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T12:50:51.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\Envio\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Envio\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\Envio\\Index.cshtml",
+              "RelativeToolTip": "Views\\Envio\\Index.cshtml",
+              "ViewState": "AQIAADMAAAAAAAAAAAAAAEgAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T12:50:01.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\DetallePago\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\DetallePago\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\DetallePago\\Index.cshtml",
+              "RelativeToolTip": "Views\\DetallePago\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T12:49:49.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\CrearUsuario\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\CrearUsuario\\Index.cshtml",
+              "ToolTip": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContrase\u00F1a\\Views\\CrearUsuario\\Index.cshtml",
+              "RelativeToolTip": "Views\\CrearUsuario\\Index.cshtml",
+              "ViewState": "AQIAAGMAAAAAAAAAAAAAAGcAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T12:39:38.926Z",
+              "EditorCaption": ""
             }
           ]
         }

@@ -115,13 +115,14 @@
     <ProjectReference Include="..\Praxair.Negocio.BackPagosEnLinea\Praxair.Negocio.BackPagosEnLinea.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="App_Start\" />
-  </ItemGroup>
-
 	<!--Vistas-->
 	<ItemGroup>
 		<Content Include="Views\**\*.cshtml" />
+	</ItemGroup>
+	<ItemGroup>
+	  <Compile Remove="App_Start\**" />
+	  <EmbeddedResource Remove="App_Start\**" />
+	  <None Remove="App_Start\**" />
 	</ItemGroup>
 	<ItemGroup>
 	  <PackageReference Include="Microsoft.Extensions.Configuration" Version="9.0.9" />

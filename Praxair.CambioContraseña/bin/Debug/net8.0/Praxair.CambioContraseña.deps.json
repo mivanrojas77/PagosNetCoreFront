@@ -117,16 +117,18 @@
           }
         }
       },
-      "Oracle.ManagedDataAccess/19.28.0": {
+      "Oracle.ManagedDataAccess.Core/3.21.190": {
         "dependencies": {
+          "System.Diagnostics.PerformanceCounter": "6.0.2",
+          "System.DirectoryServices.Protocols": "6.0.2",
           "System.Formats.Asn1": "6.0.1",
           "System.Memory": "4.6.0",
-          "System.Text.Json": "9.0.9"
+          "System.Security.Cryptography.Pkcs": "6.0.5"
         },
         "runtime": {
-          "lib/net462/Oracle.ManagedDataAccess.dll": {
-            "assemblyVersion": "4.122.19.1",
-            "fileVersion": "4.122.19.1"
+          "lib/netstandard2.1/Oracle.ManagedDataAccess.dll": {
+            "assemblyVersion": "3.1.21.1",
+            "fileVersion": "3.1.21.1"
           }
         }
       },
@@ -164,6 +166,53 @@
           }
         }
       },
+      "System.Diagnostics.PerformanceCounter/6.0.2": {
+        "dependencies": {
+          "System.Configuration.ConfigurationManager": "9.0.9"
+        },
+        "runtime": {
+          "lib/net6.0/System.Diagnostics.PerformanceCounter.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.3624.51421"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win/lib/net6.0/System.Diagnostics.PerformanceCounter.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.3624.51421"
+          }
+        }
+      },
+      "System.DirectoryServices.Protocols/6.0.2": {
+        "runtime": {
+          "lib/net6.0/System.DirectoryServices.Protocols.dll": {
+            "assemblyVersion": "6.0.0.2",
+            "fileVersion": "6.0.1823.26907"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/linux/lib/net6.0/System.DirectoryServices.Protocols.dll": {
+            "rid": "linux",
+            "assetType": "runtime",
+            "assemblyVersion": "6.0.0.2",
+            "fileVersion": "6.0.1823.26907"
+          },
+          "runtimes/osx/lib/net6.0/System.DirectoryServices.Protocols.dll": {
+            "rid": "osx",
+            "assetType": "runtime",
+            "assemblyVersion": "6.0.0.2",
+            "fileVersion": "6.0.1823.26907"
+          },
+          "runtimes/win/lib/net6.0/System.DirectoryServices.Protocols.dll": {
+            "rid": "win",
+            "assetType": "runtime",
+            "assemblyVersion": "6.0.0.2",
+            "fileVersion": "6.0.1823.26907"
+          }
+        }
+      },
       "System.Formats.Asn1/6.0.1": {},
       "System.IO.Pipelines/9.0.9": {
         "runtime": {
@@ -174,6 +223,7 @@
         }
       },
       "System.Memory/4.6.0": {},
+      "System.Security.Cryptography.Pkcs/6.0.5": {},
       "System.Security.Cryptography.ProtectedData/9.0.9": {
         "runtime": {
           "lib/net8.0/System.Security.Cryptography.ProtectedData.dll": {
@@ -213,14 +263,11 @@
       "Praxair.Negocio.BackPagosEnLinea/1.0.0": {
         "dependencies": {
           "Newtonsoft.Json": "13.0.3",
-          "Oracle.ManagedDataAccess": "19.28.0",
+          "Oracle.ManagedDataAccess.Core": "3.21.190",
           "System.Configuration.ConfigurationManager": "9.0.9"
         },
         "runtime": {
-          "Praxair.Negocio.BackPagosEnLinea.dll": {
-            "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.0.0.0"
-          }
+          "Praxair.Negocio.BackPagosEnLinea.dll": {}
         }
       }
     }
@@ -294,12 +341,12 @@
       "path": "newtonsoft.json/13.0.3",
       "hashPath": "newtonsoft.json.13.0.3.nupkg.sha512"
     },
-    "Oracle.ManagedDataAccess/19.28.0": {
+    "Oracle.ManagedDataAccess.Core/3.21.190": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-2YyPQ1TknmPVJbU4Tj9MMN7sfNzx2KtFaqx625J9CfZIvbd4F/YpS9iEmNWXt0N8swVpGI6uOYdJqgHjjkUATg==",
-      "path": "oracle.manageddataaccess/19.28.0",
-      "hashPath": "oracle.manageddataaccess.19.28.0.nupkg.sha512"
+      "sha512": "sha512-XpLujtxIOJyhMvEEKbZUyMobbwTf9YwQRyWgGKUGTmX6/99sx+nBgHwyz8fEIvj5CGBG8dNmaPhkzP4mUjvZCA==",
+      "path": "oracle.manageddataaccess.core/3.21.190",
+      "hashPath": "oracle.manageddataaccess.core.3.21.190.nupkg.sha512"
     },
     "System.Configuration.ConfigurationManager/9.0.9": {
       "type": "package",
@@ -314,6 +361,20 @@
       "sha512": "sha512-wpsUfnyv8E5K4WQaok6weewvAbQhcLwXFcHBm5U0gdEaBs85N//ssuYvRPFWwz2rO/9/DFP3A1sGMzUFBj8y3w==",
       "path": "system.diagnostics.eventlog/9.0.9",
       "hashPath": "system.diagnostics.eventlog.9.0.9.nupkg.sha512"
+    },
+    "System.Diagnostics.PerformanceCounter/6.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4SLKj8/YJ+uA7YxmKmTfk6Pnn89nxIDipfNaApe1E3I2SI+f1+INj75ysTAtKwIWj7yQK8iiUjlRcJfiINwFUQ==",
+      "path": "system.diagnostics.performancecounter/6.0.2",
+      "hashPath": "system.diagnostics.performancecounter.6.0.2.nupkg.sha512"
+    },
+    "System.DirectoryServices.Protocols/6.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vDDPWwHn3/DNZ+kPkdXHoada+tKPEC9bVqDOr4hK6HBSP7hGCUTA0Zw6WU5qpGaqa5M1/V+axHMIv+DNEbIf6g==",
+      "path": "system.directoryservices.protocols/6.0.2",
+      "hashPath": "system.directoryservices.protocols.6.0.2.nupkg.sha512"
     },
     "System.Formats.Asn1/6.0.1": {
       "type": "package",
@@ -335,6 +396,13 @@
       "sha512": "sha512-OEkbBQoklHngJ8UD8ez2AERSk2g+/qpAaSWWCBFbpH727HxDq5ydVkuncBaKcKfwRqXGWx64dS6G1SUScMsitg==",
       "path": "system.memory/4.6.0",
       "hashPath": "system.memory.4.6.0.nupkg.sha512"
+    },
+    "System.Security.Cryptography.Pkcs/6.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-eWlSq9kImkq+nDaFH/NnxVtzvZB6gRyFW/SLSMrqsR34hyoBx9++NuBrZbBqeE1UXNkl42EyGhuOxuboZCMByg==",
+      "path": "system.security.cryptography.pkcs/6.0.5",
+      "hashPath": "system.security.cryptography.pkcs.6.0.5.nupkg.sha512"
     },
     "System.Security.Cryptography.ProtectedData/9.0.9": {
       "type": "package",

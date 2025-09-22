@@ -23,7 +23,7 @@ namespace Praxair.Negocio.BackPagosEnLinea.Utilidades
             if (salida != null)
                 return salida.Token;
             else
-                return System.Configuration.ConfigurationManager.AppSettings["000"].Replace("{mensaje}","Las credenciales no son correctas");
+                return Praxair.Negocio.BackPagosEnLinea.Utilidades.Estatico.Msg00.Replace("{mensaje}","Las credenciales no son correctas");
         }
 
         public bool ValidarToken(string usuario, string token) {

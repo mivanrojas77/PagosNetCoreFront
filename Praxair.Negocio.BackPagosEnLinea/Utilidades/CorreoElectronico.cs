@@ -14,12 +14,11 @@ namespace Praxair.Negocio.BackPagosEnLinea.Utilidades
         private static string _pas = "";
 
         private static void ValoresCorreoElectronico() {
-            _host = System.Configuration.ConfigurationManager.AppSettings["002"];
-            _port = int.Parse( System.Configuration.ConfigurationManager.AppSettings["003"]);
-            _usu = System.Configuration.ConfigurationManager.AppSettings["004"];
-            _pas = System.Configuration.ConfigurationManager.AppSettings["005"];
-            _ssl = bool.Parse(System.Configuration.ConfigurationManager.AppSettings["006"]);
-
+            _host = Praxair.Negocio.BackPagosEnLinea.Utilidades.Estatico.Host;
+            _port = int.Parse(Praxair.Negocio.BackPagosEnLinea.Utilidades.Estatico.Port);
+            _usu = Praxair.Negocio.BackPagosEnLinea.Utilidades.Estatico.Usuario;
+            _pas = Praxair.Negocio.BackPagosEnLinea.Utilidades.Estatico.Password ;
+            _ssl = bool.Parse(Praxair.Negocio.BackPagosEnLinea.Utilidades.Estatico.Ssl);
         }
 
         public static bool EnvioMail(string correo, string asunto, string link) {
@@ -78,7 +77,7 @@ namespace Praxair.Negocio.BackPagosEnLinea.Utilidades
         }
         public static bool EnvioCorreo(string correo, string asunto, string link)
         {
-            string arroba = System.Configuration.ConfigurationManager.AppSettings["018"];
+            string arroba = Praxair.Negocio.BackPagosEnLinea.Utilidades.Estatico.Arroba;
             ValoresCorreoElectronico();
             MailMessage email = new MailMessage();
             System.Net.Mail.SmtpClient smtp = new System.Net.Mail.SmtpClient(_host, _port);
@@ -120,7 +119,8 @@ namespace Praxair.Negocio.BackPagosEnLinea.Utilidades
             bool salida = false;
             Dalc.EnvioCorreo oCorreo = new Dalc.EnvioCorreo();
             try {
-                string arroba = System.Configuration.ConfigurationManager.AppSettings["018"];
+                string arroba = Praxair.Negocio.BackPagosEnLinea.Utilidades.Estatico.Arroba; 
+
                 ValoresCorreoElectronico();
                 //Send teh High priority Email  
                 EmailManager mailMan = new EmailManager(_host);

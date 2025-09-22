@@ -137,6 +137,8 @@
 </body>
 </html>
 
+@inject IConfiguration Configuration
+
 @section scripts{
 
     <link rel="stylesheet" href="~/Content/bootstrap.min.css" />
@@ -145,7 +147,8 @@
     <script src="~/Scripts/bootstrap.min.js"></script>
 
     <script type="text/javascript">
-        var myVar = '/PagoTDC';
+        var raiz = '@Configuration["AppSettings:021"]';
+        var myVar = raiz + 'PagoTDC';
         //var myVar = '/IU/PagoTDC';
 
         $(document).ready(function () {

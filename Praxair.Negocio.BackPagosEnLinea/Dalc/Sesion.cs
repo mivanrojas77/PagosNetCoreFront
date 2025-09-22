@@ -284,8 +284,8 @@ namespace Praxair.Negocio.BackPagosEnLinea.Dalc
             if (!correo.Equals(string.Empty))
             {
                 string link = Utilidades.CorreoElectronico.ObtenerLink(usuario);
-                //string parteLink = System.Configuration.ConfigurationManager.AppSettings["007"].Replace("{mensaje}", link);
-                string parteLink = System.Configuration.ConfigurationManager.AppSettings["007"].ToString();
+                string parteLink = Praxair.Negocio.BackPagosEnLinea.Utilidades.Estatico.Msg00;
+
                 Utilidades.Log.EscribirLog("Token = " + link);
                 Utilidades.Log.EscribirLog("parteLink = " + parteLink);
 
@@ -306,7 +306,7 @@ namespace Praxair.Negocio.BackPagosEnLinea.Dalc
 
             }
             else {
-                salida = System.Configuration.ConfigurationManager.AppSettings["001"];
+                salida = Praxair.Negocio.BackPagosEnLinea.Utilidades.Estatico.Msg01; 
                 salida = salida.Replace("{usuario}", usuario);
             }
             return salida;

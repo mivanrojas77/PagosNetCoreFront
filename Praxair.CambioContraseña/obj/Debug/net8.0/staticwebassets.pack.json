@@ -1,0 +1,317 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Assets\\combined\\corporate\\css\\lindecorp.css",
+      "PackagePath": "staticwebassets\\Assets\\combined\\corporate\\css\\lindecorp.css"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Assets\\combined\\corporate\\css\\site.css",
+      "PackagePath": "staticwebassets\\Assets\\combined\\corporate\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Assets\\icons\\apple-touch-icon-16x16.png",
+      "PackagePath": "staticwebassets\\Assets\\icons\\apple-touch-icon-16x16.png"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Assets\\icons\\apple-touch-icon-24x24.png",
+      "PackagePath": "staticwebassets\\Assets\\icons\\apple-touch-icon-24x24.png"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Assets\\icons\\apple-touch-icon-32x32.png",
+      "PackagePath": "staticwebassets\\Assets\\icons\\apple-touch-icon-32x32.png"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Assets\\icons\\apple-touch-icon-48x48.png",
+      "PackagePath": "staticwebassets\\Assets\\icons\\apple-touch-icon-48x48.png"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Assets\\icons\\apple-touch-icon-64x64.png",
+      "PackagePath": "staticwebassets\\Assets\\icons\\apple-touch-icon-64x64.png"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Assets\\img\\Footer.png",
+      "PackagePath": "staticwebassets\\Assets\\img\\Footer.png"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Assets\\img\\header.png",
+      "PackagePath": "staticwebassets\\Assets\\img\\header.png"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\Site.css",
+      "PackagePath": "staticwebassets\\Content\\Site.css"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\bootstrap-theme.css",
+      "PackagePath": "staticwebassets\\Content\\bootstrap-theme.css"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\bootstrap-theme.css.map",
+      "PackagePath": "staticwebassets\\Content\\bootstrap-theme.css.map"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\bootstrap-theme.min.css",
+      "PackagePath": "staticwebassets\\Content\\bootstrap-theme.min.css"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\bootstrap-theme.min.css.map",
+      "PackagePath": "staticwebassets\\Content\\bootstrap-theme.min.css.map"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\bootstrap.css",
+      "PackagePath": "staticwebassets\\Content\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\Content\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\Content\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\Content\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\images\\ui-icons_444444_256x240.png",
+      "PackagePath": "staticwebassets\\Content\\images\\ui-icons_444444_256x240.png"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\images\\ui-icons_555555_256x240.png",
+      "PackagePath": "staticwebassets\\Content\\images\\ui-icons_555555_256x240.png"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\images\\ui-icons_777620_256x240.png",
+      "PackagePath": "staticwebassets\\Content\\images\\ui-icons_777620_256x240.png"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\images\\ui-icons_777777_256x240.png",
+      "PackagePath": "staticwebassets\\Content\\images\\ui-icons_777777_256x240.png"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\images\\ui-icons_cc0000_256x240.png",
+      "PackagePath": "staticwebassets\\Content\\images\\ui-icons_cc0000_256x240.png"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\images\\ui-icons_ffffff_256x240.png",
+      "PackagePath": "staticwebassets\\Content\\images\\ui-icons_ffffff_256x240.png"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\jquery-ui.css",
+      "PackagePath": "staticwebassets\\Content\\jquery-ui.css"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\jquery-ui.structure.css",
+      "PackagePath": "staticwebassets\\Content\\jquery-ui.structure.css"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Content\\jquery-ui.theme.css",
+      "PackagePath": "staticwebassets\\Content\\jquery-ui.theme.css"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Scripts\\bootstrap.js",
+      "PackagePath": "staticwebassets\\Scripts\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Scripts\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\Scripts\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Scripts\\datatables.js",
+      "PackagePath": "staticwebassets\\Scripts\\datatables.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Scripts\\datatables.min.css",
+      "PackagePath": "staticwebassets\\Scripts\\datatables.min.css"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Scripts\\datatables.min.js",
+      "PackagePath": "staticwebassets\\Scripts\\datatables.min.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Scripts\\jquery-3.4.1.js",
+      "PackagePath": "staticwebassets\\Scripts\\jquery-3.4.1.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Scripts\\jquery-3.4.1.min.js",
+      "PackagePath": "staticwebassets\\Scripts\\jquery-3.4.1.min.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Scripts\\jquery-3.4.1.min.map",
+      "PackagePath": "staticwebassets\\Scripts\\jquery-3.4.1.min.map"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Scripts\\jquery-3.4.1.slim.js",
+      "PackagePath": "staticwebassets\\Scripts\\jquery-3.4.1.slim.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Scripts\\jquery-3.4.1.slim.min.js",
+      "PackagePath": "staticwebassets\\Scripts\\jquery-3.4.1.slim.min.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Scripts\\jquery-3.4.1.slim.min.map",
+      "PackagePath": "staticwebassets\\Scripts\\jquery-3.4.1.slim.min.map"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Scripts\\jquery-ui.js",
+      "PackagePath": "staticwebassets\\Scripts\\jquery-ui.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Scripts\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\Scripts\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Scripts\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\Scripts\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Scripts\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\Scripts\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Scripts\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\Scripts\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\Scripts\\modernizr-2.8.3.js",
+      "PackagePath": "staticwebassets\\Scripts\\modernizr-2.8.3.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\css\\font-awesome.css",
+      "PackagePath": "staticwebassets\\css\\font-awesome.css"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\css\\font-awesome.min.css",
+      "PackagePath": "staticwebassets\\css\\font-awesome.min.css"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\fonts\\FontAwesome.otf",
+      "PackagePath": "staticwebassets\\fonts\\FontAwesome.otf"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\fonts\\fontawesome-webfont.eot",
+      "PackagePath": "staticwebassets\\fonts\\fontawesome-webfont.eot"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\fonts\\fontawesome-webfont.svg",
+      "PackagePath": "staticwebassets\\fonts\\fontawesome-webfont.svg"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\fonts\\fontawesome-webfont.ttf",
+      "PackagePath": "staticwebassets\\fonts\\fontawesome-webfont.ttf"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\fonts\\fontawesome-webfont.woff",
+      "PackagePath": "staticwebassets\\fonts\\fontawesome-webfont.woff"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\fonts\\fontawesome-webfont.woff2",
+      "PackagePath": "staticwebassets\\fonts\\fontawesome-webfont.woff2"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\fonts\\glyphicons-halflings-regular.eot",
+      "PackagePath": "staticwebassets\\fonts\\glyphicons-halflings-regular.eot"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\fonts\\glyphicons-halflings-regular.svg",
+      "PackagePath": "staticwebassets\\fonts\\glyphicons-halflings-regular.svg"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\fonts\\glyphicons-halflings-regular.ttf",
+      "PackagePath": "staticwebassets\\fonts\\glyphicons-halflings-regular.ttf"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\fonts\\glyphicons-halflings-regular.woff",
+      "PackagePath": "staticwebassets\\fonts\\glyphicons-halflings-regular.woff"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\fonts\\glyphicons-halflings-regular.woff2",
+      "PackagePath": "staticwebassets\\fonts\\glyphicons-halflings-regular.woff2"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\js\\datatables.js",
+      "PackagePath": "staticwebassets\\js\\datatables.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\js\\datatables.min.css",
+      "PackagePath": "staticwebassets\\js\\datatables.min.css"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\js\\datatables.min.js",
+      "PackagePath": "staticwebassets\\js\\datatables.min.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\js\\jquery-3.4.1.js",
+      "PackagePath": "staticwebassets\\js\\jquery-3.4.1.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\js\\jquery-3.4.1.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery-3.4.1.min.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\js\\jquery-3.4.1.min.map",
+      "PackagePath": "staticwebassets\\js\\jquery-3.4.1.min.map"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\js\\jquery-3.4.1.slim.js",
+      "PackagePath": "staticwebassets\\js\\jquery-3.4.1.slim.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\js\\jquery-3.4.1.slim.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery-3.4.1.slim.min.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\js\\jquery-3.4.1.slim.min.map",
+      "PackagePath": "staticwebassets\\js\\jquery-3.4.1.slim.min.map"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\js\\jquery-ui.js",
+      "PackagePath": "staticwebassets\\js\\jquery-ui.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\js\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\js\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\js\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\js\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\js\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\js\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Proyectos\\PagosNetCore\\PagosNetCoreFront\\Praxair.CambioContraseña\\wwwroot\\js\\modernizr-2.8.3.js",
+      "PackagePath": "staticwebassets\\js\\modernizr-2.8.3.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Praxair.CambioContraseña.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Praxair.CambioContraseña.props",
+      "PackagePath": "build\\Praxair.CambioContraseña.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Praxair.CambioContraseña.props",
+      "PackagePath": "buildMultiTargeting\\Praxair.CambioContraseña.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Praxair.CambioContraseña.props",
+      "PackagePath": "buildTransitive\\Praxair.CambioContraseña.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -59,6 +59,8 @@
     </div>
 </div>
 
+@inject IConfiguration Configuration
+
 @section scripts{
     <link rel="stylesheet" href="~/Content/bootstrap.min.css" />
     <script src="~/Scripts/jquery-3.4.1.js"></script>
@@ -66,9 +68,9 @@
     <script src="~/Scripts/bootstrap.min.js"></script>
 
     <script type="text/javascript">
-
+        var raiz = '@Configuration["AppSettings:021"]';
         //var myVar = '/Envio';
-        var myVar = '/IU/Envio';
+        var myVar = raiz + 'Envio';
         var usu = '';
         var tok = '';
         $(document).ready(function () {

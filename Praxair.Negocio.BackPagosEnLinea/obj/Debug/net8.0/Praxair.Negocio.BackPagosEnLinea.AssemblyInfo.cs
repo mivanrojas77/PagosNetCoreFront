@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Praxair.Negocio.BackPagosEnLinea")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a1cc77d51453b5672a95f7982f1bdfabd016a962")]
 [assembly: System.Reflection.AssemblyProductAttribute("Praxair.Negocio.BackPagosEnLinea")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Praxair.Negocio.BackPagosEnLinea")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
